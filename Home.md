@@ -1,6 +1,7 @@
 <h1>OpenSim World Map v0.1</h1>
 Welcome to the OpenSim World Map wiki!
 <h2>Demo</h2>
+
 ![OpenSim World Map v0.1](https://github.com/djphil/osworldmap/blob/master/img/screenshot.png?raw=true)
 
 <h2>Features</h2>
