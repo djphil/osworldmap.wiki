@@ -1,13 +1,14 @@
-<h1>OpenSim World Map v0.1</h1>
+<h1>OpenSim World Map v0.2</h1>
 Welcome to the OpenSim World Map wiki!
 <h2>Demo</h2>
 
-![OpenSim World Map v0.1](https://github.com/djphil/osworldmap/blob/master/img/screenshot.png?raw=true)
+![OpenSim World Map v0.2](https://github.com/djphil/osworldmap/blob/master/img/screenshots/screenshot_01.png?raw=true)
 
 <h2>Features</h2>
-* Coordinates<br />
+* Coordinates and Free Coordinates <br />
 * Regions uuid<br />
 * TP Local, TP Hop, TP HG and TP HG V3 buttons<br />
+* Customisable default marker;
 more coming ...<br />
 
 <h2>Requierment</h2>
